@@ -6,6 +6,8 @@ Dernière exécution complète : 2026-12-26, Windows 10, Blender 4.5.10 LTS, Pyt
 
 ### Hors ligne, lancés par GitHub Actions
 
+Exécutés à chaque changement sous Windows avec Python 3.9 et sous Ubuntu avec Python 3.13.
+
 ```powershell
 python -m unittest discover -s tests
 ```
