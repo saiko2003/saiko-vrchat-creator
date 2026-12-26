@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+dist/
+sortie/
+*.blend
+*.blend1
+*.fbx
+.claude/
+.env
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

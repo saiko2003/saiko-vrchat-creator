@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Catalogue vidéo — saiko-vrchat-creator</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f4ef;--card:#fff;--ink:#23201c;--mute:#625b52;--line:#d9d2c6;--acc:#a8400f;--ok:#256b45;--ko:#9c2222}
+@media(prefers-color-scheme:dark){:root{--bg:#191715;--card:#23201d;--ink:#eee8df;--mute:#b0a697;--line:#3d3832;--acc:#f0935c;--ok:#7fcfa0;--ko:#f09090}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+header,main{max-width:1080px;margin:0 auto;padding:1.25rem 1rem}
+h1{font-size:1.6rem;margin:0 0 .3rem;text-wrap:balance}
+header p{margin:.2rem 0;color:var(--mute);max-width:70ch}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:8px;align-items:end}
+label{display:block;font-size:.85rem;color:var(--mute)}
+label.wide{grid-column:1/-1}
+input[type=search],select{width:100%;margin-top:.2rem;padding:.5rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+label.check{display:flex;gap:.5rem;align-items:center;color:var(--ink);padding:.5rem 0}
+button{padding:.55rem .9rem;font:inherit;color:var(--card);background:var(--acc);border:0;border-radius:6px;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#count{margin:1rem 0 .5rem;font-weight:600}
+ul#list{list-style:none;margin:0;padding:0}
+#list>li{padding:.9rem 0;border-top:1px solid var(--line)}
+#list h2{font-size:1.05rem;margin:0;overflow-wrap:anywhere}
+a{color:var(--acc)}
+.meta{color:var(--mute);font-size:.9rem;margin:.15rem 0}
+.ok{color:var(--ok)}.ko{color:var(--ko)}
+#list p{margin:.3rem 0;max-width:75ch}
+details{font-size:.92rem}details ol{columns:2 320px;padding-left:1.2rem;margin:.4rem 0}
+</style>
+</head>
+<body>
+<header>
+<h1>Catalogue vidéo — saiko-vrchat-creator</h1>
+<p id="intro"></p>
+<p>Aucune vidéo n’a été visionnée ni transcrite pour ce catalogue. « Page consultée » signifie que le titre, la durée et les chapitres publiés ont été lus sur la page de la vidéo. Les vidéos restent chez leurs auteurs.</p>
+</header>
+<main>
+<form id="f">
+<label class="wide">Rechercher (titre, chaîne, chapitre, note)<input type="search" id="q" autocomplete="off"></label>
+<label>Étape<select id="step"></select></label>
+<label>Langue<select id="language"></select></label>
+<label>Niveau<select id="level"></select></label>
+<label>Logiciel<select id="software"></select></label>
+<label>Format<select id="format"></select></label>
+<label>Vérification<select id="status"></select></label>
+<label class="check"><input type="checkbox" id="rec"> Recommandées</label>
+<button type="reset">Remettre à zéro</button>
+</form>
+<p id="count" role="status" aria-live="polite"></p>
+<ul id="list"></ul>
+<noscript><p>JavaScript est désactivé : consultez l’index Markdown <code>references/videos.md</code>.</p></noscript>
+</main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("data").textContent),V=D.videos,U="__inconnu__";
+const $=id=>document.getElementById(id);
+const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const link=(u,t)=>{const a=el("a",t);if(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}(&t=\d+s)?$/.test(u))a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a};
+const get={step:v=>v.steps,language:v=>[v.language],level:v=>[v.level],software:v=>v.software,format:v=>[v.format],status:v=>[v.status]};
+const LANG={fr:"français",en:"anglais",ja:"japonais",de:"allemand",es:"espagnol",ko:"coréen"};
+const name=(k,x)=>k==="step"?x+" — "+D.steps[x]:k==="language"?(LANG[x]||x):x;
+const vals=(k,v)=>{const a=(get[k](v)||[]).filter(x=>x!=null&&x!=="");return a.length?a:[U]};
+for(const k in get){const s=$(k),set=new Set(V.flatMap(v=>vals(k,v)));s.append(new Option("Tous",""));
+ [...set].filter(x=>x!==U).sort().forEach(x=>s.append(new Option(name(k,x),x)));if(set.has(U))s.append(new Option("Inconnu",U))}
+const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const hay=V.map(v=>norm([v.title,v.channel,v.interest,v.notes,...v.chapters.map(c=>c.title)].filter(Boolean).join(" ")));
+const dur=s=>s==null?null:Math.floor(s/60)+" min "+String(s%60).padStart(2,"0");
+function draw(){
+ const words=norm($("q").value).split(/\s+/).filter(Boolean);
+ const r=V.filter((v,i)=>words.every(w=>hay[i].includes(w))&&(!$("rec").checked||v.recommended)&&Object.keys(get).every(k=>!$(k).value||vals(k,v).includes($(k).value)));
+ $("count").textContent=r.length+(r.length>1?" vidéos sur ":" vidéo sur ")+V.length;
+ $("list").replaceChildren(...r.map(v=>{const li=el("li"),h=el("h2");
+  h.append(v.status==="indisponible"?el("span",v.title):link(v.url,v.title));li.append(h);
+  li.append(el("p",[v.channel,v.language?name("language",v.language):"langue inconnue",v.level||"niveau inconnu",v.format||"format inconnu",dur(v.duration_seconds),v.software.join(", ")||"logiciel inconnu"].filter(Boolean).join(" · "),"meta"));
+  li.append(el("p","Étapes : "+(v.steps.map(x=>name("step",x)).join(", ")||"inconnues"),"meta"));
+  li.append(el("p","Vérification : "+v.status+" ("+v.checked_on+")"+(v.recommended?" · recommandée":""),"meta "+(v.status==="indisponible"?"ko":"ok")));
+  if(v.interest)li.append(el("p",v.interest));if(v.notes)li.append(el("p","À savoir : "+v.notes));
+  if(v.chapters.length){const d=el("details"),o=el("ol");d.append(el("summary",v.chapters.length+" chapitres publiés par l’auteur"));
+   v.chapters.forEach(c=>{const x=el("li");x.append(link(c.url,c.time)," "+c.title);o.append(x)});d.append(o);li.append(d)}
+  return li}));
+}
+$("intro").textContent=V.length+" vidéos, liens contrôlés le "+D.checked_on+". Page utilisable hors ligne, sans traceur.";
+$("f").addEventListener("input",draw);$("f").addEventListener("submit",e=>e.preventDefault());
+$("f").addEventListener("reset",()=>setTimeout(draw));draw();
+</script>
+</body>
+</html>

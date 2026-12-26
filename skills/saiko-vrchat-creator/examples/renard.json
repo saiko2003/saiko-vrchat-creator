@@ -1,0 +1,15 @@
+{
+  "name": "Renard_asymetrique",
+  "muzzle_width": 0.95,
+  "muzzle_length": 1.05,
+  "ear_tilt": 14,
+  "ear_tilt_right": 30,
+  "ear_fold": 0,
+  "ear_fold_right": 75,
+  "eye_size": 1.05,
+  "color_main": "#d9692b",
+  "color_light": "#fbf1e2",
+  "color_dark": "#3a2622",
+  "color_iris": "#3f9f8c",
+  "color_patch": "#7a3a24"
+}

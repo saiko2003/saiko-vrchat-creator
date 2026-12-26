@@ -1,0 +1,40 @@
+name: Proposer une vidéo / Suggest a video
+description: Ajouter ou corriger une entrée du catalogue.
+labels: [video]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Lien YouTube
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: dropdown
+    id: steps
+    attributes:
+      label: Étapes couvertes / Steps covered
+      multiple: true
+      options:
+        - A. Référence et volume
+        - B. Tête et visage
+        - C. Corps, mains, queue
+        - D. Vêtements
+        - E. UV et textures
+        - F. Rig, poids, expressions
+        - G. Unity et interactions
+        - H. PC, Quest, optimisation
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Langue parlée / Spoken language
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Ce qu'elle apporte / What it adds
+      description: Dites si vous l'avez regardée en entier, et signalez tout lien avec son auteur. / Say whether you watched it entirely, and disclose any link with its author.
+    validations:
+      required: true

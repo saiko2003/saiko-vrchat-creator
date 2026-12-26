@@ -1,0 +1,6353 @@
+{
+ "schema": 1,
+ "checked_on": "2026-12-26",
+ "steps": {
+  "A": "Référence et proportions",
+  "B": "Tête",
+  "C": "Corps, cheveux et queue",
+  "D": "Vêtements et accessoires",
+  "E": "UV et textures",
+  "F": "Rig, poids et expressions",
+  "G": "Unity et SDK VRChat",
+  "H": "PC et Android/Quest",
+  "I": "Dépannage"
+ },
+ "videos": [
+  {
+   "id": "3qClBddqtto",
+   "url": "https://www.youtube.com/watch?v=3qClBddqtto",
+   "title": "Blender 3D Character Creation Process | Furry VRChat Avatar",
+   "channel": "Xandu",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "A",
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Xandu",
+    "title": "Blender 3D Character Creation Process | Furry VRChat Avatar"
+   }
+  },
+  {
+   "id": "_a7jqKf18fk",
+   "url": "https://www.youtube.com/watch?v=_a7jqKf18fk",
+   "title": "Making a VRChat Avatar from Start to Finish | Intermediate Walkthrough",
+   "channel": "Samaye",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "F",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "intermédiaire",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Samaye",
+    "title": "Making a VRChat Avatar from Start to Finish | Intermediate Walkthrough"
+   }
+  },
+  {
+   "id": "yUYgFRnbYEM",
+   "url": "https://www.youtube.com/watch?v=yUYgFRnbYEM",
+   "title": "Making a VRCHAT Avatar From Scratch",
+   "channel": "Tahvo",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": 53,
+   "published": "2025-01-05",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "Dure 53 secondes : aperçu, pas un tutoriel.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Tahvo",
+    "title": "Making a VRCHAT Avatar From Scratch"
+   }
+  },
+  {
+   "id": "6U2pOAGU-II",
+   "url": "https://www.youtube.com/watch?v=6U2pOAGU-II",
+   "title": "I made a VRChat Avatar in THREE DAYS | Intermediate Walkthrough",
+   "channel": "Samaye",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "F",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "intermédiaire",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Samaye",
+    "title": "I made a VRChat Avatar in THREE DAYS | Intermediate Walkthrough"
+   }
+  },
+  {
+   "id": "8Rue7iTxbTY",
+   "url": "https://www.youtube.com/watch?v=8Rue7iTxbTY",
+   "title": "Making a Custom VRChat Avatar In BLENDER!",
+   "channel": "Shonzo",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Shonzo",
+    "title": "Making a Custom VRChat Avatar In BLENDER!"
+   }
+  },
+  {
+   "id": "D0v-_xIMLuc",
+   "url": "https://www.youtube.com/watch?v=D0v-_xIMLuc",
+   "title": "3D Blender Vrchat Unity workflow, making Furry avatars",
+   "channel": "TARINA",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "A",
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "TARINA",
+    "title": "3D Blender Vrchat Unity workflow, making Furry avatars"
+   }
+  },
+  {
+   "id": "ZSxchJeTOmY",
+   "url": "https://www.youtube.com/watch?v=ZSxchJeTOmY",
+   "title": "Stylized VRChat Avatar Creation in Blender |Part 1",
+   "channel": "Md Shanto",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "A",
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Md Shanto",
+    "title": "Stylized VRChat Avatar Creation in Blender |Part 1"
+   }
+  },
+  {
+   "id": "MHRpTbz6Tgc",
+   "url": "https://www.youtube.com/watch?v=MHRpTbz6Tgc",
+   "title": "5 Minute Avatar-Creation Speedrun",
+   "channel": "Bucket's Turds",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "F",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Bucket's Turds",
+    "title": "5 Minute Avatar-Creation Speedrun"
+   }
+  },
+  {
+   "id": "Ef9PBX0q3to",
+   "url": "https://www.youtube.com/watch?v=Ef9PBX0q3to",
+   "title": "【blender】VRchat用アバターの制作過程【メイキングに非ず】",
+   "channel": "ONEGAME群馬支店(太田)",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "B type continuous employment support ONEGAMEota",
+    "title": "【blender】VRchat用アバターの制作過程【メイキングに非ず】"
+   }
+  },
+  {
+   "id": "lSxxbahcCiQ",
+   "url": "https://www.youtube.com/watch?v=lSxxbahcCiQ",
+   "title": "【むつきラボ】PURINなアバター作ってVRChatに持っていくぞ！【Blender・Unity・VRChat】",
+   "channel": "みんなであそぶ ラボTube【学びラボ】",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Unity"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "indisponible",
+    "metadata": "non vérifiées",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "oEmbed répond 404 et la page indique « Vidéo non disponible ». Raison inconnue (suppression ou passage en privé).",
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "みんなであそぶ ラボTube【学びラボ】",
+    "title": "【むつきラボ】PURINなアバター作ってVRChatに持っていくぞ！【Blender・Unity・VRChat】"
+   }
+  },
+  {
+   "id": "eMgDxOgUiEM",
+   "url": "https://www.youtube.com/watch?v=eMgDxOgUiEM",
+   "title": "【作業配信】アバター改変をする配信♪【Unity】",
+   "channel": "めかにゃんこ",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "めかにゃんこ",
+    "title": "【作業配信】アバター改変をする配信♪【Unity】"
+   }
+  },
+  {
+   "id": "MGz8xVNJFLk",
+   "url": "https://www.youtube.com/watch?v=MGz8xVNJFLk",
+   "title": "【 #vrchat #作業配信 】改変配信｜初心者大歓迎♪｜VRM化にチャレンジ",
+   "channel": "くすく。 / Kusuku.",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "くすく。 / Kusuku.",
+    "title": "【 #vrchat #作業配信  】改変配信｜初心者大歓迎♪｜VRM化にチャレンジ"
+   }
+  },
+  {
+   "id": "4koYu7i3HIY",
+   "url": "https://www.youtube.com/watch?v=4koYu7i3HIY",
+   "title": "I DID THIS IN 19 MINUTES - Avatar Speedruns",
+   "channel": "Samaye",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "F",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Création en vidéo",
+    "channel": "Samaye",
+    "title": "I DID THIS IN 19 MINUTES - Avatar Speedruns"
+   }
+  },
+  {
+   "id": "aibABFiZ3Mo",
+   "url": "https://www.youtube.com/watch?v=aibABFiZ3Mo",
+   "title": "How-To: Create Your Own Custom Texture for a VRChat Furry Avatar",
+   "channel": "Northinu Dog",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1822,
+   "published": "2020-11-08",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "oEmbed répond 401 (intégration désactivée), mais la page de la vidéo est disponible.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Northinu Dog",
+    "title": "How-To: Create Your Own Custom Texture for a VRChat Furry Avatar"
+   }
+  },
+  {
+   "id": "9aoAl68ni-I",
+   "url": "https://www.youtube.com/watch?v=9aoAl68ni-I",
+   "title": "Painting Rexouium VRChat Avatar | Substance Painter Timelapse",
+   "channel": "NileGray",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Substance Painter"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "NileGray",
+    "title": "Painting Rexouium VRChat Avatar | Substance Painter Timelapse"
+   }
+  },
+  {
+   "id": "mdy3_p6I3bE",
+   "url": "https://www.youtube.com/watch?v=mdy3_p6I3bE",
+   "title": "How to get YOUR FURSONA into VRCHAT! (+ Retexturing Tutorial) [The Bottle Ep93]",
+   "channel": "Pocari Roo",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "E",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1489,
+   "published": "2020-10-24",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Pocari Roo",
+    "title": "How to get YOUR FURSONA into VRCHAT! (+ Retexturing Tutorial) [The Bottle Ep93]"
+   }
+  },
+  {
+   "id": "eVkNZI7vNlc",
+   "url": "https://www.youtube.com/watch?v=eVkNZI7vNlc",
+   "title": "Add Hair Ears & Tail to your VRChat Avatar in Blender EASILY, Merge Armatures & Add Alpha Materials",
+   "channel": "Ask Amber",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C",
+    "F"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Ask Amber",
+    "title": "Add Hair Ears & Tail to your VRChat Avatar in Blender EASILY,  Merge Armatures & Add Alpha Materials"
+   }
+  },
+  {
+   "id": "EpPjjtcDNdo",
+   "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo",
+   "title": "How to animate Ears and Tails using hand gestures! | Vrchat Avatar 3.0",
+   "channel": "imayellowfox",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 2189,
+   "published": "2023-12-31",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Disclaimer",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=0s"
+    },
+    {
+     "time": "0:11",
+     "seconds": 11,
+     "title": "Intro/Rambling",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=11s"
+    },
+    {
+     "time": "0:45",
+     "seconds": 45,
+     "title": "Creating The Ear Animations",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=45s"
+    },
+    {
+     "time": "2:15",
+     "seconds": 135,
+     "title": "Mirroring Ear Rotation Values",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=135s"
+    },
+    {
+     "time": "3:47",
+     "seconds": 227,
+     "title": "Fix for animating on main avatar",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=227s"
+    },
+    {
+     "time": "4:27",
+     "seconds": 267,
+     "title": "Making Idle Ear Animation",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=267s"
+    },
+    {
+     "time": "6:42",
+     "seconds": 402,
+     "title": "Setting Up The Gesture Layer",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=402s"
+    },
+    {
+     "time": "9:11",
+     "seconds": 551,
+     "title": "Making Avatar Mask For The Ears",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=551s"
+    },
+    {
+     "time": "10:40",
+     "seconds": 640,
+     "title": "Actually Setting Up The Gesture Layer This Time",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=640s"
+    },
+    {
+     "time": "11:36",
+     "seconds": 696,
+     "title": "Important!!",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=696s"
+    },
+    {
+     "time": "13:08",
+     "seconds": 788,
+     "title": "Important!! Pt 2.",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=788s"
+    },
+    {
+     "time": "13:50",
+     "seconds": 830,
+     "title": "Making An Empty Animation",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=830s"
+    },
+    {
+     "time": "15:40",
+     "seconds": 940,
+     "title": "Testing Layers In Unity",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=940s"
+    },
+    {
+     "time": "17:30",
+     "seconds": 1050,
+     "title": "Fixing My Mistake",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=1050s"
+    },
+    {
+     "time": "19:26",
+     "seconds": 1166,
+     "title": "Making The Tail Animations",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=1166s"
+    },
+    {
+     "time": "27:45",
+     "seconds": 1665,
+     "title": "Setting Up The Gesture Layer (Tail)",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=1665s"
+    },
+    {
+     "time": "28:04",
+     "seconds": 1684,
+     "title": "Making Avatar Mask (Tail)",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=1684s"
+    },
+    {
+     "time": "28:34",
+     "seconds": 1714,
+     "title": "Setting Up The Gesture Layer (Tail) Again",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=1714s"
+    },
+    {
+     "time": "33:20",
+     "seconds": 2000,
+     "title": "!Turn Off Gesture Left/Right Weight On Tail And Ear Animations!",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=2000s"
+    },
+    {
+     "time": "35:37",
+     "seconds": 2137,
+     "title": "Conclusion",
+     "url": "https://www.youtube.com/watch?v=EpPjjtcDNdo&t=2137s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur oreilles, queue, couche Gesture et Avatar Mask.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "imayellowfox",
+    "title": "How to animate Ears and Tails using hand gestures! | Vrchat Avatar 3.0"
+   }
+  },
+  {
+   "id": "ffCCELJoDLc",
+   "url": "https://www.youtube.com/watch?v=ffCCELJoDLc",
+   "title": "VRChat Tail Wag Animation Tutorial (Physbones)",
+   "channel": "VRC Beginner Academy",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 369,
+   "published": "2023-06-27",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "VRC Beginner Academy",
+    "title": "VRChat Tail Wag Animation Tutorial (Physbones)"
+   }
+  },
+  {
+   "id": "Iulnm99J_F0",
+   "url": "https://www.youtube.com/watch?v=Iulnm99J_F0",
+   "title": "How to: Tail/Ear grab with animation / VRChat Tutorial",
+   "channel": "Sofie",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 271,
+   "published": "2024-09-17",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=Iulnm99J_F0&t=0s"
+    },
+    {
+     "time": "0:30",
+     "seconds": 30,
+     "title": "Making the animation",
+     "url": "https://www.youtube.com/watch?v=Iulnm99J_F0&t=30s"
+    },
+    {
+     "time": "1:51",
+     "seconds": 111,
+     "title": "How to set up your physbones",
+     "url": "https://www.youtube.com/watch?v=Iulnm99J_F0&t=111s"
+    },
+    {
+     "time": "2:38",
+     "seconds": 158,
+     "title": "Setting up your parameters and layer",
+     "url": "https://www.youtube.com/watch?v=Iulnm99J_F0&t=158s"
+    },
+    {
+     "time": "3:59",
+     "seconds": 239,
+     "title": "In-Game showcase of interaction",
+     "url": "https://www.youtube.com/watch?v=Iulnm99J_F0&t=239s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur réaction d’une queue ou d’une oreille attrapée, PhysBones et paramètres.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Sofie",
+    "title": "How to: Tail/Ear grab with animation / VRChat Tutorial"
+   }
+  },
+  {
+   "id": "x2fSplYvVoo",
+   "url": "https://www.youtube.com/watch?v=x2fSplYvVoo",
+   "title": "How to get Fur / Realistic look on your VRChat Avatar (Substance Painter)",
+   "channel": "20nik",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Substance Painter"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "20nik",
+    "title": "How to get Fur / Realistic look on your VRChat Avatar (Substance Painter)"
+   }
+  },
+  {
+   "id": "CYnXo2-6yXs",
+   "url": "https://www.youtube.com/watch?v=CYnXo2-6yXs",
+   "title": "Canine Recolor Tutorial",
+   "channel": "JuliaWinterpaw",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "JuliaWinterpaw",
+    "title": "Canine Recolor Tutorial"
+   }
+  },
+  {
+   "id": "SUD6Co7FAZA",
+   "url": "https://www.youtube.com/watch?v=SUD6Co7FAZA",
+   "title": "How To Make Your Own Rexouium Avatar For VRChat Using SkinEdit",
+   "channel": "Markcreator",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Markcreator",
+    "title": "How To Make Your Own Rexouium Avatar For VRChat Using SkinEdit"
+   }
+  },
+  {
+   "id": "RQRJN5fGFjs",
+   "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs",
+   "title": "How to Add Clothes to Rexouium Avatar in Unity! (VRCFury, Blendshapes & Clipping Fix)",
+   "channel": "Sergei White",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity",
+    "VRCFury"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 311,
+   "published": "2026-08-29",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:02",
+     "seconds": 2,
+     "title": "shirt",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=2s"
+    },
+    {
+     "time": "00:14",
+     "seconds": 14,
+     "title": "shirt blendshape link",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=14s"
+    },
+    {
+     "time": "00:25",
+     "seconds": 25,
+     "title": "shirt Toggles",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=25s"
+    },
+    {
+     "time": "00:48",
+     "seconds": 48,
+     "title": "shirt MaterialSwap",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=48s"
+    },
+    {
+     "time": "01:27",
+     "seconds": 87,
+     "title": "shirt blendshape toggle",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=87s"
+    },
+    {
+     "time": "01:50",
+     "seconds": 110,
+     "title": "hoodie",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=110s"
+    },
+    {
+     "time": "01:58",
+     "seconds": 118,
+     "title": "hoodie shirt on blendshape",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=118s"
+    },
+    {
+     "time": "02:12",
+     "seconds": 132,
+     "title": "hoodie material swap",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=132s"
+    },
+    {
+     "time": "02:27",
+     "seconds": 147,
+     "title": "hoodie open blendshape",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=147s"
+    },
+    {
+     "time": "03:03",
+     "seconds": 183,
+     "title": "play mode testing",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=183s"
+    },
+    {
+     "time": "03:47",
+     "seconds": 227,
+     "title": "sweatpants",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=227s"
+    },
+    {
+     "time": "04:08",
+     "seconds": 248,
+     "title": "pants testing",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=248s"
+    },
+    {
+     "time": "04:32",
+     "seconds": 272,
+     "title": "pants clipping fix",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=272s"
+    },
+    {
+     "time": "04:45",
+     "seconds": 285,
+     "title": "clothes test",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=285s"
+    },
+    {
+     "time": "05:05",
+     "seconds": 305,
+     "title": "gogoloco pose test",
+     "url": "https://www.youtube.com/watch?v=RQRJN5fGFjs&t=305s"
+    }
+   ],
+   "recommended": false,
+   "interest": null,
+   "notes": "Spécifique à la base Rexouium.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Sergei White",
+    "title": "How to Add Clothes to Rexouium Avatar in Unity! (VRCFury, Blendshapes & Clipping Fix)"
+   }
+  },
+  {
+   "id": "nDxVbmjlcbA",
+   "url": "https://www.youtube.com/watch?v=nDxVbmjlcbA",
+   "title": "Rexouium VRChat Toggle Tutorial",
+   "channel": "XedtheDead",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "XedtheDead",
+    "title": "Rexouium VRChat Toggle Tutorial"
+   }
+  },
+  {
+   "id": "n5IGTFDMOv0",
+   "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0",
+   "title": "How I Made This 3D Furry Avatar | BLENDER - WORKFLOW",
+   "channel": "Shonzo",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": 4606,
+   "published": "2025-05-13",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00:00",
+     "seconds": 0,
+     "title": "intro",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=0s"
+    },
+    {
+     "time": "00:00:11",
+     "seconds": 11,
+     "title": "creating base from scratch",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=11s"
+    },
+    {
+     "time": "00:19:25",
+     "seconds": 1165,
+     "title": "modeling teeth/fangs",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=1165s"
+    },
+    {
+     "time": "00:30:41",
+     "seconds": 1841,
+     "title": "starting textures",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=1841s"
+    },
+    {
+     "time": "00:52:20",
+     "seconds": 3140,
+     "title": "creating face emotes",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=3140s"
+    },
+    {
+     "time": "01:01:01",
+     "seconds": 3661,
+     "title": "rigging & weight-painting",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=3661s"
+    },
+    {
+     "time": "01:07:13",
+     "seconds": 4033,
+     "title": "Model Testing",
+     "url": "https://www.youtube.com/watch?v=n5IGTFDMOv0&t=4033s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Seule entrée furry du corpus dont les chapitres couvrent base, dents, textures, expressions et rig. Démonstration longue.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Furry et accessoires",
+    "channel": "Shonzo",
+    "title": "How I Made This 3D Furry Avatar | BLENDER - WORKFLOW"
+   }
+  },
+  {
+   "id": "i4iChnznTGA",
+   "url": "https://www.youtube.com/watch?v=i4iChnznTGA",
+   "title": "Tuto Unity VRChat 2026 (Partie 1) : Upload un Avatar, Les Bases",
+   "channel": "EclairCat's Videos",
+   "language": "fr",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1544,
+   "published": "2025-12-25",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Installation Unity Hub",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=0s"
+    },
+    {
+     "time": "0:57",
+     "seconds": 57,
+     "title": "Installation VRChat Creator Companion",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=57s"
+    },
+    {
+     "time": "2:48",
+     "seconds": 168,
+     "title": "Création d'un Projet Unity",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=168s"
+    },
+    {
+     "time": "4:48",
+     "seconds": 288,
+     "title": "Importation des Packages requis",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=288s"
+    },
+    {
+     "time": "9:22",
+     "seconds": 562,
+     "title": "Presentation de l'interface Unity",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=562s"
+    },
+    {
+     "time": "12:05",
+     "seconds": 725,
+     "title": "Chercher un avatar",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=725s"
+    },
+    {
+     "time": "14:01",
+     "seconds": 841,
+     "title": "Importation de l'avatar et présentation des composants",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=841s"
+    },
+    {
+     "time": "19:58",
+     "seconds": 1198,
+     "title": "L'onglet Vrchat SDK",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=1198s"
+    },
+    {
+     "time": "24:48",
+     "seconds": 1488,
+     "title": "Test Avatar sur VRC",
+     "url": "https://www.youtube.com/watch?v=i4iChnznTGA&t=1488s"
+    }
+   ],
+   "recommended": true,
+   "interest": "En français. Chapitres : Unity Hub, VCC, projet, packages, onglet SDK, test.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "EclairCat Gaming French",
+    "title": "Tuto Unity VRChat 2026 (Partie 1) : Upload un Avatar, Les Bases"
+   }
+  },
+  {
+   "id": "IRQ3wXM10t4",
+   "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4",
+   "title": "Tuto Unity VRChat 2026 (Partie 2) : Ajouter Modifier les Cheveux sur votre avatar",
+   "channel": "EclairCat's Videos",
+   "language": "fr",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C",
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Modular Avatar",
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1155,
+   "published": "2026-01-03",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:15",
+     "seconds": 15,
+     "title": "Retirer ce qui gène",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=15s"
+    },
+    {
+     "time": "01:18",
+     "seconds": 78,
+     "title": "Modifier via les Blendshapes",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=78s"
+    },
+    {
+     "time": "03:10",
+     "seconds": 190,
+     "title": "Ajouter une nouvelle coupe",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=190s"
+    },
+    {
+     "time": "04:46",
+     "seconds": 286,
+     "title": "Liaison des cheveux à la tête",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=286s"
+    },
+    {
+     "time": "05:58",
+     "seconds": 358,
+     "title": "Liaison des cheveux manuellement avec Modular Avatar",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=358s"
+    },
+    {
+     "time": "07:56",
+     "seconds": 476,
+     "title": "Résumé 1",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=476s"
+    },
+    {
+     "time": "08:46",
+     "seconds": 526,
+     "title": "Ajouter n'importe quel cheveux et l'adapter",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=526s"
+    },
+    {
+     "time": "12:44",
+     "seconds": 764,
+     "title": "Modifier la texture des cheveux",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=764s"
+    },
+    {
+     "time": "17:09",
+     "seconds": 1029,
+     "title": "Décalquer les zones à modifier",
+     "url": "https://www.youtube.com/watch?v=IRQ3wXM10t4&t=1029s"
+    }
+   ],
+   "recommended": false,
+   "interest": null,
+   "notes": "Modification de cheveux existants, pas une création.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "EclairCat Gaming French",
+    "title": "Tuto Unity VRChat 2026 (Partie 2) : Ajouter Modifier les Cheveux sur votre avatar"
+   }
+  },
+  {
+   "id": "0tsa4aL7NJY",
+   "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY",
+   "title": "Tuto Unity VRChat 2026 (Partie 3) : Ajouter un Vêtement sur votre avatar !",
+   "channel": "EclairCat's Videos",
+   "language": "fr",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Modular Avatar",
+    "Unity",
+    "VRCFury"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 660,
+   "published": "2026-01-13",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=0s"
+    },
+    {
+     "time": "00:59",
+     "seconds": 59,
+     "title": "Comment trouver son vêtement.",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=59s"
+    },
+    {
+     "time": "02:56",
+     "seconds": 176,
+     "title": "Modular Avatar 1er Exemple : Vêtement préfait avec Toogle",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=176s"
+    },
+    {
+     "time": "05:39",
+     "seconds": 339,
+     "title": "Modular Avatar 2eme Exemple : Vêtement en partant de zero.",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=339s"
+    },
+    {
+     "time": "07:51",
+     "seconds": 471,
+     "title": "Exemple avec VRCFury.",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=471s"
+    },
+    {
+     "time": "09:09",
+     "seconds": 549,
+     "title": "Résumé",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=549s"
+    },
+    {
+     "time": "09:44",
+     "seconds": 584,
+     "title": "Explication de la méthode manuelle (non conseillé)",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=584s"
+    },
+    {
+     "time": "10:29",
+     "seconds": 629,
+     "title": "Fin",
+     "url": "https://www.youtube.com/watch?v=0tsa4aL7NJY&t=629s"
+    }
+   ],
+   "recommended": true,
+   "interest": "En français. Chapitres : vêtement avec Modular Avatar, puis VRCFury.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "EclairCat Gaming French",
+    "title": "Tuto Unity VRChat 2026 (Partie 3) : Ajouter un Vêtement sur votre avatar !"
+   }
+  },
+  {
+   "id": "UkCYb2gYWyg",
+   "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg",
+   "title": "Tuto Faire Les Textures Simple De Son Avatar Objets VRC [FR]",
+   "channel": "Don Uchiki VRC",
+   "language": "fr",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 821,
+   "published": "2022-06-07",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=0s"
+    },
+    {
+     "time": "0:32",
+     "seconds": 32,
+     "title": "Descriptif",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=32s"
+    },
+    {
+     "time": "1:24",
+     "seconds": 84,
+     "title": "Descriptif Metallic",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=84s"
+    },
+    {
+     "time": "1:42",
+     "seconds": 102,
+     "title": "Descriptif Normal Map",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=102s"
+    },
+    {
+     "time": "2:02",
+     "seconds": 122,
+     "title": "Descriptif Occlusion",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=122s"
+    },
+    {
+     "time": "6:16",
+     "seconds": 376,
+     "title": "Méthode 1 Texture directe",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=376s"
+    },
+    {
+     "time": "7:06",
+     "seconds": 426,
+     "title": "Méthode 2 Texture Blender",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=426s"
+    },
+    {
+     "time": "11:17",
+     "seconds": 677,
+     "title": "Exporter sa texture faite",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=677s"
+    },
+    {
+     "time": "12:07",
+     "seconds": 727,
+     "title": "Utiliser sur Unity",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=727s"
+    },
+    {
+     "time": "13:08",
+     "seconds": 788,
+     "title": "Outro",
+     "url": "https://www.youtube.com/watch?v=UkCYb2gYWyg&t=788s"
+    }
+   ],
+   "recommended": true,
+   "interest": "En français. Chapitres : rôle des cartes, texture directe, texture dans Blender, usage dans Unity.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "Don Uchiki VRC",
+    "title": "Tuto Faire Les Textures Simple De Son Avatar Objets VRC [FR]"
+   }
+  },
+  {
+   "id": "Ja71WPwSppM",
+   "url": "https://www.youtube.com/watch?v=Ja71WPwSppM",
+   "title": "Comment Ajouté des Vêtements sur un Avatar VRChat",
+   "channel": "Ariax",
+   "language": "fr",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "Ariax",
+    "title": "Comment Ajouté des Vêtements sur un Avatar VRChat"
+   }
+  },
+  {
+   "id": "YHsHAaRpZmg",
+   "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg",
+   "title": "Comment importer un avatar sur VRChat ? (PC & Quest) - 2025",
+   "channel": "Nexia",
+   "language": "fr",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G",
+    "H"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity",
+    "VRCFury"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 753,
+   "published": "2025-07-31",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=0s"
+    },
+    {
+     "time": "00:42",
+     "seconds": 42,
+     "title": "Installer Creator Companion",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=42s"
+    },
+    {
+     "time": "01:30",
+     "seconds": 90,
+     "title": "Installer Unity",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=90s"
+    },
+    {
+     "time": "01:49",
+     "seconds": 109,
+     "title": "La bonne version Unity",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=109s"
+    },
+    {
+     "time": "02:55",
+     "seconds": 175,
+     "title": "L'avatar pour le Tuto",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=175s"
+    },
+    {
+     "time": "03:10",
+     "seconds": 190,
+     "title": "Visual Studio",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=190s"
+    },
+    {
+     "time": "03:33",
+     "seconds": 213,
+     "title": "Installer vrcfury",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=213s"
+    },
+    {
+     "time": "03:48",
+     "seconds": 228,
+     "title": "Ouvrir le projet",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=228s"
+    },
+    {
+     "time": "08:01",
+     "seconds": 481,
+     "title": "La version Quest (android)",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=481s"
+    },
+    {
+     "time": "10:33",
+     "seconds": 633,
+     "title": "Faire l'imposteur",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=633s"
+    },
+    {
+     "time": "10:56",
+     "seconds": 656,
+     "title": "En VR !",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=656s"
+    },
+    {
+     "time": "11:23",
+     "seconds": 683,
+     "title": "Fin",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=683s"
+    },
+    {
+     "time": "11:47",
+     "seconds": 707,
+     "title": "Annonce",
+     "url": "https://www.youtube.com/watch?v=YHsHAaRpZmg&t=707s"
+    }
+   ],
+   "recommended": true,
+   "interest": "En français. Chapitres : VCC, version Unity, puis version Quest (Android).",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "Nexia",
+    "title": "Comment importer un avatar sur VRChat ? (PC & Quest) - 2025"
+   }
+  },
+  {
+   "id": "0oVmFhurRo0",
+   "url": "https://www.youtube.com/watch?v=0oVmFhurRo0",
+   "title": "Tuto fr Vrchat Unity importer un avatar level1",
+   "channel": "Maître Tékà",
+   "language": "fr",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Tutos français",
+    "channel": "Maître Tékà",
+    "title": "Tuto fr Vrchat Unity importer un avatar level1"
+   }
+  },
+  {
+   "id": "uVTwu6s_zcY",
+   "url": "https://www.youtube.com/watch?v=uVTwu6s_zcY",
+   "title": "Making an Orca Kemonomimi VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for Thaldrion",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making an Orca Kemonomimi VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for Thaldrion"
+   }
+  },
+  {
+   "id": "ArqRuvY1oUI",
+   "url": "https://www.youtube.com/watch?v=ArqRuvY1oUI",
+   "title": "Making a 3D snake VTuber & VRChat Avatar model【#VRoid Speedsculpt】Commission for Eiram",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making a 3D snake VTuber & VRChat Avatar model【#VRoid Speedsculpt】Commission for Eiram"
+   }
+  },
+  {
+   "id": "uyVJV9_DXbo",
+   "url": "https://www.youtube.com/watch?v=uyVJV9_DXbo",
+   "title": "Making a VRChat outfit & hair in VRoid Studio【#VRoid Speedsculpt】Commission for JewelReeBox",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C",
+    "D"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making a VRChat outfit & hair in VRoid Studio【#VRoid Speedsculpt】Commission for JewelReeBox"
+   }
+  },
+  {
+   "id": "BGdQyjymxv4",
+   "url": "https://www.youtube.com/watch?v=BGdQyjymxv4",
+   "title": "☆ Amaymonsend ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Amaymonsend ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "k8MObvpi8Ro",
+   "url": "https://www.youtube.com/watch?v=k8MObvpi8Ro",
+   "title": "Making a male VRoid model【#VRoid Studio Speedsculpt】VTuber & VRChat avatar commission for CableCatVT",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making a male VRoid model【#VRoid Studio Speedsculpt】VTuber & VRChat avatar commission for CableCatVT"
+   }
+  },
+  {
+   "id": "_H7OxfXc9A0",
+   "url": "https://www.youtube.com/watch?v=_H7OxfXc9A0",
+   "title": "☆ Cream Cheasy ☆ 3D VTuber VRChat Avatar | VRoid model Showcase & Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Cream Cheasy ☆ 3D VTuber VRChat Avatar | VRoid model Showcase & Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "dt9IgZwJpqU",
+   "url": "https://www.youtube.com/watch?v=dt9IgZwJpqU",
+   "title": "☆ Jessta☆ Asymmetric 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Jessta☆ Asymmetric 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "H_4hRKfGKz4",
+   "url": "https://www.youtube.com/watch?v=H_4hRKfGKz4",
+   "title": "☆ Nautica Celestia ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Nautica Celestia ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "itUnnkW-rDY",
+   "url": "https://www.youtube.com/watch?v=itUnnkW-rDY",
+   "title": "☆ MissEcho☆ 3D VTuber & VRChat Avatar Commission | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ MissEcho☆ 3D VTuber & VRChat Avatar Commission | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "XmEG4zMULgM",
+   "url": "https://www.youtube.com/watch?v=XmEG4zMULgM",
+   "title": "☆Furepha☆ Zelda BOTW Zora OC VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆Furepha☆ Zelda BOTW Zora OC VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "j05Sn7TghKE",
+   "url": "https://www.youtube.com/watch?v=j05Sn7TghKE",
+   "title": "☆ Cy Berspace - Commission ☆ 3D VTuber VRChat Model | VRoid Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Cy Berspace - Commission ☆ 3D VTuber VRChat Model | VRoid Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "Vat_3JcEAtI",
+   "url": "https://www.youtube.com/watch?v=Vat_3JcEAtI",
+   "title": "Making a 3D VTuber & VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for JewelReeBox",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making a 3D VTuber & VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for JewelReeBox"
+   }
+  },
+  {
+   "id": "FRen526fSDI",
+   "url": "https://www.youtube.com/watch?v=FRen526fSDI",
+   "title": "☆ Viceray ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆ Viceray ☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "YVNxEfT3AWs",
+   "url": "https://www.youtube.com/watch?v=YVNxEfT3AWs",
+   "title": "☆MarioSonic☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "☆MarioSonic☆ 3D VTuber & VRChat Avatar | VRoid 3D Model Making【#VRoid Studio Speedsculpt】"
+   }
+  },
+  {
+   "id": "6DPp60NSNaM",
+   "url": "https://www.youtube.com/watch?v=6DPp60NSNaM",
+   "title": "Making a boxer 3D VTuber & VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for Cosita",
+   "channel": "☆ LYROID ☆",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "☆ LYROID ☆",
+    "title": "Making a boxer 3D VTuber & VRChat avatar in VRoid Studio【#VRoid Speedsculpt】Commission for Cosita"
+   }
+  },
+  {
+   "id": "D1BjDw-af_I",
+   "url": "https://www.youtube.com/watch?v=D1BjDw-af_I",
+   "title": "Tutorial: Making your own VRChat Avatars With VRoid (for PC & Quest)",
+   "channel": "BakaGaming VR",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G",
+    "H"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "VRoid et créations accélérées",
+    "channel": "BakaGaming VR",
+    "title": "Tutorial: Making your own VRChat Avatars With VRoid (for PC & Quest)"
+   }
+  },
+  {
+   "id": "hRwnXnQ5kYs",
+   "url": "https://www.youtube.com/watch?v=hRwnXnQ5kYs",
+   "title": "Basics of Creating a VRChat Avatar | From Scratch",
+   "channel": "Rabbi32",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "démonstration",
+   "format_basis": "titre",
+   "duration_seconds": 376,
+   "published": "2023-02-15",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rabbi32",
+    "title": "Basics of Creating a VRChat Avatar | From Scratch"
+   }
+  },
+  {
+   "id": "_iDQ4fyFBcs",
+   "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs",
+   "title": "[Blender 2.8+] Simple Avatar Creation (From Scratch!) - VRChat Tutorial",
+   "channel": "Bucket's Turds",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.8+"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 4578,
+   "published": "2021-05-04",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=0s"
+    },
+    {
+     "time": "1:00",
+     "seconds": 60,
+     "title": "Concept Art (Greasepencil)",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=60s"
+    },
+    {
+     "time": "5:12",
+     "seconds": 312,
+     "title": "Modeling",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=312s"
+    },
+    {
+     "time": "20:35",
+     "seconds": 1235,
+     "title": "Rigging and Weight Painting",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=1235s"
+    },
+    {
+     "time": "41:27",
+     "seconds": 2487,
+     "title": "Texture Painting",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=2487s"
+    },
+    {
+     "time": "52:32",
+     "seconds": 3152,
+     "title": "Lipsync Visemes (Shapekeys)",
+     "url": "https://www.youtube.com/watch?v=_iDQ4fyFBcs&t=3152s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Parcours complet depuis zéro : modélisation, rig et poids, peinture de texture, visèmes (d’après les chapitres publiés).",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Bucket's Turds",
+    "title": "[Blender 2.8+] Simple Avatar Creation (From Scratch!) - VRChat Tutorial"
+   }
+  },
+  {
+   "id": "4dCqejz6_lU",
+   "url": "https://www.youtube.com/watch?v=4dCqejz6_lU",
+   "title": "How to Make a VRChat Avatar in 2025 | Blender",
+   "channel": "Samaye",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "B",
+    "D",
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1629,
+   "published": "2024-12-19",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=0s"
+    },
+    {
+     "time": "0:50",
+     "seconds": 50,
+     "title": "What you need",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=50s"
+    },
+    {
+     "time": "1:31",
+     "seconds": 91,
+     "title": "How to find assets",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=91s"
+    },
+    {
+     "time": "4:43",
+     "seconds": 283,
+     "title": "Exporting your files",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=283s"
+    },
+    {
+     "time": "5:12",
+     "seconds": 312,
+     "title": "Importing Body and Head",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=312s"
+    },
+    {
+     "time": "6:25",
+     "seconds": 385,
+     "title": "Attaching clothing to armature",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=385s"
+    },
+    {
+     "time": "7:30",
+     "seconds": 450,
+     "title": "How to do a data transfer",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=450s"
+    },
+    {
+     "time": "9:50",
+     "seconds": 590,
+     "title": "Robust Weight Transfer",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=590s"
+    },
+    {
+     "time": "10:52",
+     "seconds": 652,
+     "title": "Shapekeys to prevent clipping between clothing",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=652s"
+    },
+    {
+     "time": "12:55",
+     "seconds": 775,
+     "title": "When assets don't fit the body",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=775s"
+    },
+    {
+     "time": "17:00",
+     "seconds": 1020,
+     "title": "Using shapekeys on socks and using Alt+S",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=1020s"
+    },
+    {
+     "time": "19:50",
+     "seconds": 1190,
+     "title": "Adding hair",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=1190s"
+    },
+    {
+     "time": "21:54",
+     "seconds": 1314,
+     "title": "Fixing elbow clipping",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=1314s"
+    },
+    {
+     "time": "23:00",
+     "seconds": 1380,
+     "title": "Eye tracking and Visemes",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=1380s"
+    },
+    {
+     "time": "24:00",
+     "seconds": 1440,
+     "title": "Adding a tail and ears",
+     "url": "https://www.youtube.com/watch?v=4dCqejz6_lU&t=1440s"
+    }
+   ],
+   "recommended": false,
+   "interest": null,
+   "notes": "D’après ses chapitres, assemblage d’assets existants (corps, tête, cheveux), pas une modélisation depuis zéro.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Samaye",
+    "title": "How to Make a VRChat Avatar in 2025 | Blender"
+   }
+  },
+  {
+   "id": "tDLOhAgrZTM",
+   "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM",
+   "title": "How to Make Your FIRST VRChat Avatar in Blender | Part 1 - Base and Head",
+   "channel": "Ask Amber",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender",
+    "Cats"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1718,
+   "published": "2024-02-20",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=0s"
+    },
+    {
+     "time": "0:33",
+     "seconds": 33,
+     "title": "Downloading Blender and Cats",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=33s"
+    },
+    {
+     "time": "1:16",
+     "seconds": 76,
+     "title": "Installing Cats",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=76s"
+    },
+    {
+     "time": "2:09",
+     "seconds": 129,
+     "title": "File Organization",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=129s"
+    },
+    {
+     "time": "4:21",
+     "seconds": 261,
+     "title": "Import your base FBX",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=261s"
+    },
+    {
+     "time": "5:37",
+     "seconds": 337,
+     "title": "BRIEF blendshapes and shapekeys overview",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=337s"
+    },
+    {
+     "time": "7:15",
+     "seconds": 435,
+     "title": "Fixing your model",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=435s"
+    },
+    {
+     "time": "8:48",
+     "seconds": 528,
+     "title": "Materials overview",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=528s"
+    },
+    {
+     "time": "13:48",
+     "seconds": 828,
+     "title": "Importing the head FBX",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=828s"
+    },
+    {
+     "time": "14:45",
+     "seconds": 885,
+     "title": "Moving and scaling in Blender",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=885s"
+    },
+    {
+     "time": "15:56",
+     "seconds": 956,
+     "title": "Sizing of an avatar head",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=956s"
+    },
+    {
+     "time": "19:09",
+     "seconds": 1149,
+     "title": "How to set up blender alpha textures and materials",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=1149s"
+    },
+    {
+     "time": "22:10",
+     "seconds": 1330,
+     "title": "How to edit hidden shapekey materials",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=1330s"
+    },
+    {
+     "time": "25:08",
+     "seconds": 1508,
+     "title": "Merging the armatures",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=1508s"
+    },
+    {
+     "time": "27:56",
+     "seconds": 1676,
+     "title": "Outtro",
+     "url": "https://www.youtube.com/watch?v=tDLOhAgrZTM&t=1676s"
+    }
+   ],
+   "recommended": false,
+   "interest": null,
+   "notes": "D’après ses chapitres, la vidéo importe une base et une tête FBX existantes et fusionne les armatures (Cats). Ce n’est pas une création depuis zéro, malgré le titre.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Ask Amber",
+    "title": "How to Make Your FIRST VRChat Avatar in Blender | Part 1 - Base and Head"
+   }
+  },
+  {
+   "id": "o34v2leOlkw",
+   "url": "https://www.youtube.com/watch?v=o34v2leOlkw",
+   "title": "Lesson 1: How to Create your first Custom VRChat Avatar 2020",
+   "channel": "Sitra Salmiakki 💤😈 Horror Enthusiast",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "Date de 2020 d’après le titre : interface et SDK anciens.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Sitra Salmiakki 💤😈 Horror Enthusiast",
+    "title": "Lesson 1: How to Create your first Custom VRChat Avatar 2020"
+   }
+  },
+  {
+   "id": "b57MrBGZLMA",
+   "url": "https://www.youtube.com/watch?v=b57MrBGZLMA",
+   "title": "[Blender 2.79] Simple Custom Avatar Creation for beginners (From Scratch!) - VRChat Tutorial",
+   "channel": "Bucket's Turds",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.79"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Bucket's Turds",
+    "title": "[Blender 2.79] Simple Custom Avatar Creation for beginners (From Scratch!) - VRChat Tutorial"
+   }
+  },
+  {
+   "id": "5JA0f8ZgIw0",
+   "url": "https://www.youtube.com/watch?v=5JA0f8ZgIw0",
+   "title": "Part 1 How to make a basic head in Blender | VTuber VRchat Avatar .etc",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1441,
+   "published": "2020-11-08",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Part 1 How to make a basic head in Blender | VTuber VRchat Avatar .etc"
+   }
+  },
+  {
+   "id": "QattTKbHR0M",
+   "url": "https://www.youtube.com/watch?v=QattTKbHR0M",
+   "title": "Blender Part 1 How to Make a Body || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 4489,
+   "published": "2022-11-23",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=0s"
+    },
+    {
+     "time": "0:28",
+     "seconds": 28,
+     "title": "Animation Intro Sequence",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=28s"
+    },
+    {
+     "time": "1:00",
+     "seconds": 60,
+     "title": "Quads Tris and Ngons",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=60s"
+    },
+    {
+     "time": "1:54",
+     "seconds": 114,
+     "title": "Setting up the scene and Blender basics",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=114s"
+    },
+    {
+     "time": "4:05",
+     "seconds": 245,
+     "title": "How to Add a reference image to Blender",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=245s"
+    },
+    {
+     "time": "9:20",
+     "seconds": 560,
+     "title": "How to make the Neck & Torso",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=560s"
+    },
+    {
+     "time": "23:42",
+     "seconds": 1422,
+     "title": "How to make the Legs",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=1422s"
+    },
+    {
+     "time": "26:34",
+     "seconds": 1594,
+     "title": "How to make simple Chibi feet",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=1594s"
+    },
+    {
+     "time": "32:12",
+     "seconds": 1932,
+     "title": "How to make Arms",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=1932s"
+    },
+    {
+     "time": "33:32",
+     "seconds": 2012,
+     "title": "How to use the Proportional Editing Brush",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=2012s"
+    },
+    {
+     "time": "36:11",
+     "seconds": 2171,
+     "title": "How to add a Subdivision Modifier",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=2171s"
+    },
+    {
+     "time": "39:12",
+     "seconds": 2352,
+     "title": "Body topology Examples and why Shape matters",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=2352s"
+    },
+    {
+     "time": "42:55",
+     "seconds": 2575,
+     "title": "How to add a Collarbone",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=2575s"
+    },
+    {
+     "time": "47:24",
+     "seconds": 2844,
+     "title": "How to add a better shaped butt",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=2844s"
+    },
+    {
+     "time": "53:35",
+     "seconds": 3215,
+     "title": "Why you should beware of too much topology",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3215s"
+    },
+    {
+     "time": "54:06",
+     "seconds": 3246,
+     "title": "How to make a more complex Belly and belly button",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3246s"
+    },
+    {
+     "time": "56:51",
+     "seconds": 3411,
+     "title": "How to add Chest/Breasts",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3411s"
+    },
+    {
+     "time": "59:13",
+     "seconds": 3553,
+     "title": "How to use Sculpt mode to smoth areas",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3553s"
+    },
+    {
+     "time": "1:00:03",
+     "seconds": 3603,
+     "title": "Getting rid of the chest",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3603s"
+    },
+    {
+     "time": "1:00:47",
+     "seconds": 3647,
+     "title": "Implying a ribcage shape",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3647s"
+    },
+    {
+     "time": "1:01:37",
+     "seconds": 3697,
+     "title": "How to add Elbows & Knees joints",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3697s"
+    },
+    {
+     "time": "1:05:58",
+     "seconds": 3958,
+     "title": "Minor tweaks (Arms & Butt)",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=3958s"
+    },
+    {
+     "time": "1:07:12",
+     "seconds": 4032,
+     "title": "Cleaning up",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=4032s"
+    },
+    {
+     "time": "1:14:08",
+     "seconds": 4448,
+     "title": "Outro",
+     "url": "https://www.youtube.com/watch?v=QattTKbHR0M&t=4448s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres détaillés sur référence, torse, jambes, bras, topologie, coudes et genoux.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 1 How to Make a Body || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "MPEi9e5dpm8",
+   "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8",
+   "title": "Blender Part 3 How to Make Hands (and some extras) || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 5206,
+   "published": "2022-12-11",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=0s"
+    },
+    {
+     "time": "00:11",
+     "seconds": 11,
+     "title": "Animation intro sequence",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=11s"
+    },
+    {
+     "time": "00:44",
+     "seconds": 44,
+     "title": "Why not model flat hands",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=44s"
+    },
+    {
+     "time": "02:22",
+     "seconds": 142,
+     "title": "How to model the Basic Hand Shape",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=142s"
+    },
+    {
+     "time": "14:10",
+     "seconds": 850,
+     "title": "How to shape the Hand From Reference",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=850s"
+    },
+    {
+     "time": "22:10",
+     "seconds": 1330,
+     "title": "How to add finger Joints",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=1330s"
+    },
+    {
+     "time": "26:00",
+     "seconds": 1560,
+     "title": "How to taper the fingers",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=1560s"
+    },
+    {
+     "time": "32:00",
+     "seconds": 1920,
+     "title": "How to add knuckles",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=1920s"
+    },
+    {
+     "time": "36:05",
+     "seconds": 2165,
+     "title": "How to edit the thumb",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2165s"
+    },
+    {
+     "time": "38:25",
+     "seconds": 2305,
+     "title": "How to pose the fingers",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2305s"
+    },
+    {
+     "time": "40:23",
+     "seconds": 2423,
+     "title": "How to add Finger Nails",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2423s"
+    },
+    {
+     "time": "43:26",
+     "seconds": 2606,
+     "title": "Continuing How to pose the fingers",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2606s"
+    },
+    {
+     "time": "44:28",
+     "seconds": 2668,
+     "title": "How to pose the thumb",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2668s"
+    },
+    {
+     "time": "45:13",
+     "seconds": 2713,
+     "title": "How to refine the Hand with crease and sharpen tools",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2713s"
+    },
+    {
+     "time": "48:02",
+     "seconds": 2882,
+     "title": "Fixing the Hand Orientation",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=2882s"
+    },
+    {
+     "time": "51:14",
+     "seconds": 3074,
+     "title": "How to model Ears",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=3074s"
+    },
+    {
+     "time": "59:10",
+     "seconds": 3550,
+     "title": "How to attach the Ears to the Head",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=3550s"
+    },
+    {
+     "time": "1:02:05",
+     "seconds": 3725,
+     "title": "How to add Eyebrows",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=3725s"
+    },
+    {
+     "time": "1:04:00",
+     "seconds": 3840,
+     "title": "How to add Eyelashes",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=3840s"
+    },
+    {
+     "time": "1:10:30",
+     "seconds": 4230,
+     "title": "How to detail Eyelashes",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=4230s"
+    },
+    {
+     "time": "1:14:20",
+     "seconds": 4460,
+     "title": "How to add the Eye Crease",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=4460s"
+    },
+    {
+     "time": "1:15:58",
+     "seconds": 4558,
+     "title": "How to make Teeth and Tongue",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=4558s"
+    },
+    {
+     "time": "1:23:30",
+     "seconds": 5010,
+     "title": "How to Join the Hand to Body",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=5010s"
+    },
+    {
+     "time": "1:26:07",
+     "seconds": 5167,
+     "title": "Patreons and Outro",
+     "url": "https://www.youtube.com/watch?v=MPEi9e5dpm8&t=5167s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur mains, doigts, oreilles, cils, dents et langue.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 3 How to Make Hands (and some extras) || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "0EbE0QqdQWw",
+   "url": "https://www.youtube.com/watch?v=0EbE0QqdQWw",
+   "title": "Blender Part 4 How to Make Hair || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 4 How to Make Hair || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "FzRLR8SGVK0",
+   "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0",
+   "title": "Blender Part 5 How to: Rigging Basics || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1873,
+   "published": "2022-12-26",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=0s"
+    },
+    {
+     "time": "2:15",
+     "seconds": 135,
+     "title": "Tutorial start",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=135s"
+    },
+    {
+     "time": "3:07",
+     "seconds": 187,
+     "title": "Let's do a practice rig together",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=187s"
+    },
+    {
+     "time": "5:47",
+     "seconds": 347,
+     "title": "Adding the Armature",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=347s"
+    },
+    {
+     "time": "11:12",
+     "seconds": 672,
+     "title": "Weight paint Mode",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=672s"
+    },
+    {
+     "time": "6:32",
+     "seconds": 392,
+     "title": "Weight Paint Examples",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=392s"
+    },
+    {
+     "time": "29:50",
+     "seconds": 1790,
+     "title": "Outro",
+     "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0&t=1790s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Rig d’exercice et Weight Paint d’après les chapitres. Un horodatage publié (6:32) n’est pas dans l’ordre.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 5 How to: Rigging Basics || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "t0cJuVhO0dw",
+   "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw",
+   "title": "Blender Part 8 How to Texture Paint || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Krita"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 3875,
+   "published": "2023-01-15",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=0s"
+    },
+    {
+     "time": "0:54",
+     "seconds": 54,
+     "title": "Basic Rendering Tips",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=54s"
+    },
+    {
+     "time": "2:54",
+     "seconds": 174,
+     "title": "Basic Body Rendering Technique I use",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=174s"
+    },
+    {
+     "time": "3:54",
+     "seconds": 234,
+     "title": "How to Texture paint a Default cube. Blender Brush Examples",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=234s"
+    },
+    {
+     "time": "16:40",
+     "seconds": 1000,
+     "title": "How to Texture Paint the Body, Head & Hair using Blender and Krita",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=1000s"
+    },
+    {
+     "time": "23:58",
+     "seconds": 1438,
+     "title": "How to UV Unwrap for the Head & Hair",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=1438s"
+    },
+    {
+     "time": "35:34",
+     "seconds": 2134,
+     "title": "Texture painting Using Bucket Fill",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=2134s"
+    },
+    {
+     "time": "40:47",
+     "seconds": 2447,
+     "title": "UV Unwrap for the Body",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=2447s"
+    },
+    {
+     "time": "43:07",
+     "seconds": 2587,
+     "title": "Texture Painting Tips and Examples",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=2587s"
+    },
+    {
+     "time": "45:24",
+     "seconds": 2724,
+     "title": "How to set up \"Layers\" in Blender with Shader Nodes",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=2724s"
+    },
+    {
+     "time": "51:35",
+     "seconds": 3095,
+     "title": "Texturing with Layers example",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=3095s"
+    },
+    {
+     "time": "53:48",
+     "seconds": 3228,
+     "title": "Some more Tips on Texture Painting in Blender and Krita",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=3228s"
+    },
+    {
+     "time": "1:03:57",
+     "seconds": 3837,
+     "title": "Outro",
+     "url": "https://www.youtube.com/watch?v=t0cJuVhO0dw&t=3837s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur la peinture dans Blender, le dépliage et les calques par nœuds.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 8 How to Texture Paint || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "ZHdEn3uP6Cc",
+   "url": "https://www.youtube.com/watch?v=ZHdEn3uP6Cc",
+   "title": "Blender Part 8.5 Texture Paint Timelapse || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "timelapse",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 8.5 Texture Paint Timelapse || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "9GvXGfewfL0",
+   "url": "https://www.youtube.com/watch?v=9GvXGfewfL0",
+   "title": "Part 9 How to UV Unwrap your base model | VTuber VRchat Avatar .etc",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 2781,
+   "published": "2020-11-26",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Part 9 How to UV Unwrap your base model | VTuber VRchat Avatar .etc"
+   }
+  },
+  {
+   "id": "7MDyVTpxW8E",
+   "url": "https://www.youtube.com/watch?v=7MDyVTpxW8E",
+   "title": "Blender Part 10 How to Upload your Model to VRChat || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 10 How to Upload your Model to VRChat || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "iDwcuIpfqjs",
+   "url": "https://www.youtube.com/watch?v=iDwcuIpfqjs",
+   "title": "Blender Part 11 How to add Clothing || VTuber Vrchat Avatar Tutorial 2022",
+   "channel": "Rainhet Chaneru 3D",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "D"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Rainhet Chaneru 3D",
+    "title": "Blender Part 11 How to add Clothing || VTuber Vrchat Avatar Tutorial 2022"
+   }
+  },
+  {
+   "id": "UkaF6oP4Au8",
+   "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8",
+   "title": "How to Make Clothes from SCRATCH in Blender for VRChat (Full Guide & Tutorial)",
+   "channel": "HTC VIVE",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Unity",
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 3591,
+   "published": "2025-06-14",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "How to Easily Create Clothes in Blender from Scratch for VRChat Avatars (Beginners Guide)",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=0s"
+    },
+    {
+     "time": "01:35",
+     "seconds": 95,
+     "title": "Choosing outfit inspiration",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=95s"
+    },
+    {
+     "time": "01:47",
+     "seconds": 107,
+     "title": "Choosing a model base",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=107s"
+    },
+    {
+     "time": "02:47",
+     "seconds": 167,
+     "title": "Import a VRM model to Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=167s"
+    },
+    {
+     "time": "04:10",
+     "seconds": 250,
+     "title": "How to export a model from VRoid Studio & optimize your model",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=250s"
+    },
+    {
+     "time": "08:49",
+     "seconds": 529,
+     "title": "Blender basics",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=529s"
+    },
+    {
+     "time": "10:10",
+     "seconds": 610,
+     "title": "How to import a reference image to Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=610s"
+    },
+    {
+     "time": "11:05",
+     "seconds": 665,
+     "title": "How to model a shirt from scratch in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=665s"
+    },
+    {
+     "time": "22:22",
+     "seconds": 1342,
+     "title": "How to add a subdivision surface modifier for smoother shirts",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=1342s"
+    },
+    {
+     "time": "22:49",
+     "seconds": 1369,
+     "title": "Sculpting the shirt",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=1369s"
+    },
+    {
+     "time": "24:35",
+     "seconds": 1475,
+     "title": "How to model sweatpants from scratch in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=1475s"
+    },
+    {
+     "time": "31:41",
+     "seconds": 1901,
+     "title": "How to add a subdivision surface modifier for smoother-textured pants",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=1901s"
+    },
+    {
+     "time": "33:39",
+     "seconds": 2019,
+     "title": "How do UVs work and what are they?",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2019s"
+    },
+    {
+     "time": "34:21",
+     "seconds": 2061,
+     "title": "How to create UVs for pants in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2061s"
+    },
+    {
+     "time": "35:20",
+     "seconds": 2120,
+     "title": "How to create UVs for a shirt in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2120s"
+    },
+    {
+     "time": "36:16",
+     "seconds": 2176,
+     "title": "How to texture a shirt in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2176s"
+    },
+    {
+     "time": "37:31",
+     "seconds": 2251,
+     "title": "How to create a bump map in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2251s"
+    },
+    {
+     "time": "38:57",
+     "seconds": 2337,
+     "title": "How to texture plaid pants in Blender",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2337s"
+    },
+    {
+     "time": "40:56",
+     "seconds": 2456,
+     "title": "How to weight paint a shirt in Blender for a VRChat model",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2456s"
+    },
+    {
+     "time": "42:53",
+     "seconds": 2573,
+     "title": "How to weight pant pants in Blender for a VRChat model",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2573s"
+    },
+    {
+     "time": "48:49",
+     "seconds": 2929,
+     "title": "Exporting your model for Unity",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=2929s"
+    },
+    {
+     "time": "51:20",
+     "seconds": 3080,
+     "title": "Fixing your textures & materials in Unity",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=3080s"
+    },
+    {
+     "time": "54:36",
+     "seconds": 3276,
+     "title": "Editing bones on your model",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=3276s"
+    },
+    {
+     "time": "56:07",
+     "seconds": 3367,
+     "title": "Editing the view position",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=3367s"
+    },
+    {
+     "time": "57:27",
+     "seconds": 3447,
+     "title": "Uploading your model to VRChat",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=3447s"
+    },
+    {
+     "time": "59:10",
+     "seconds": 3550,
+     "title": "Final Result",
+     "url": "https://www.youtube.com/watch?v=UkaF6oP4Au8&t=3550s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres couvrant modélisation d’un haut et d’un pantalon, UV, texture, poids et passage Unity.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "HTC VIVE",
+    "title": "How to Make Clothes from SCRATCH in Blender for VRChat (Full Guide & Tutorial)"
+   }
+  },
+  {
+   "id": "GHZoWIqzks8",
+   "url": "https://www.youtube.com/watch?v=GHZoWIqzks8",
+   "title": "VRCHAT| how to rig hair! (scratch made)",
+   "channel": "Lazminq art",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C",
+    "F"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Lazminq art",
+    "title": "VRCHAT|  how to rig hair! (scratch made)"
+   }
+  },
+  {
+   "id": "k8DQY_DNDPM",
+   "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM",
+   "title": "Learn to Weight Paint | Beginner Friendly Overview | Blender, VRChat",
+   "channel": "Chiimera",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 878,
+   "published": "2024-10-30",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=0s"
+    },
+    {
+     "time": "00:30",
+     "seconds": 30,
+     "title": "What is Weight Painting?",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=30s"
+    },
+    {
+     "time": "01:30",
+     "seconds": 90,
+     "title": "Preparation (Parenting Mesh to Armature)",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=90s"
+    },
+    {
+     "time": "03:21",
+     "seconds": 201,
+     "title": "Weight Paint Mode",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=201s"
+    },
+    {
+     "time": "04:02",
+     "seconds": 242,
+     "title": "Tools",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=242s"
+    },
+    {
+     "time": "04:47",
+     "seconds": 287,
+     "title": "Blend Modes",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=287s"
+    },
+    {
+     "time": "06:12",
+     "seconds": 372,
+     "title": "Selecting Bones",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=372s"
+    },
+    {
+     "time": "07:00",
+     "seconds": 420,
+     "title": "Tricks/Tips",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=420s"
+    },
+    {
+     "time": "07:25",
+     "seconds": 445,
+     "title": "Masking",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=445s"
+    },
+    {
+     "time": "08:42",
+     "seconds": 522,
+     "title": "Oops! Wrong Bone!",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=522s"
+    },
+    {
+     "time": "09:21",
+     "seconds": 561,
+     "title": "Reseting Pose",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=561s"
+    },
+    {
+     "time": "09:55",
+     "seconds": 595,
+     "title": "Automatic Weights",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=595s"
+    },
+    {
+     "time": "10:32",
+     "seconds": 632,
+     "title": "Robust Weight Transfer",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=632s"
+    },
+    {
+     "time": "12:16",
+     "seconds": 736,
+     "title": "More Info",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=736s"
+    },
+    {
+     "time": "13:42",
+     "seconds": 822,
+     "title": "Closing",
+     "url": "https://www.youtube.com/watch?v=k8DQY_DNDPM&t=822s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres centrés sur Weight Paint : outils, masques, poids automatiques, transfert.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Chiimera",
+    "title": "Learn to Weight Paint | Beginner Friendly Overview | Blender, VRChat"
+   }
+  },
+  {
+   "id": "KdC8p7Gggds",
+   "url": "https://www.youtube.com/watch?v=KdC8p7Gggds",
+   "title": "Blender Beginner Walkthrough VRChat Avatar Tutorial",
+   "channel": "Ask Amber",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Ask Amber",
+    "title": "Blender Beginner Walkthrough   VRChat Avatar Tutorial"
+   }
+  },
+  {
+   "id": "sXngTXkuQWc",
+   "url": "https://www.youtube.com/watch?v=sXngTXkuQWc",
+   "title": "MAKE VRCHAT AVATAR TEXTURES WITH SUBSTANCE PAINTER #vrchatfbt #furry #vrchatavatar",
+   "channel": "Kokou",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Substance Painter"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Kokou",
+    "title": "MAKE VRCHAT AVATAR TEXTURES WITH SUBSTANCE PAINTER #vrchatfbt  #furry #vrchatavatar"
+   }
+  },
+  {
+   "id": "FPqzPtPxjh0",
+   "url": "https://www.youtube.com/watch?v=FPqzPtPxjh0",
+   "title": "How To Texture & Upload Your FIRST VRChat Avatar Beginner Guide 2026",
+   "channel": "Silverzon",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "E",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "Silverzon",
+    "title": "How To Texture & Upload Your FIRST VRChat Avatar Beginner Guide 2026"
+   }
+  },
+  {
+   "id": "lh5NRSfhrg8",
+   "url": "https://www.youtube.com/watch?v=lh5NRSfhrg8",
+   "title": "TUTORIAL BLENDER - Haciendo avatares de VRChat desde cero. Parte 1",
+   "channel": "La Cafetería",
+   "language": "es",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "La Cafetería",
+    "title": "TUTORIAL BLENDER - Haciendo avatares de VRChat desde cero. Parte 1"
+   }
+  },
+  {
+   "id": "Q5HqFRjJXQM",
+   "url": "https://www.youtube.com/watch?v=Q5HqFRjJXQM",
+   "title": "TUTORIAL BLENDER - Haciendo avatares de VRChat desde cero. Parte 2 (Modelado de cuerpo)",
+   "channel": "La Cafetería",
+   "language": "es",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "La Cafetería",
+    "title": "TUTORIAL BLENDER - Haciendo avatares de VRChat desde cero. Parte 2 (Modelado de cuerpo)"
+   }
+  },
+  {
+   "id": "vlKrBvXtP3o",
+   "url": "https://www.youtube.com/watch?v=vlKrBvXtP3o",
+   "title": "VRChat 아바타 제작하기 1강 -블렌더와 CATS플러그인-",
+   "channel": "KVCG Official Channel",
+   "language": "ko",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "F"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Cats"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 3094,
+   "published": "2018-10-13",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "10:36",
+     "seconds": 636,
+     "title": "시작",
+     "url": "https://www.youtube.com/watch?v=vlKrBvXtP3o&t=636s"
+    },
+    {
+     "time": "14:10",
+     "seconds": 850,
+     "title": "블렌더 실행",
+     "url": "https://www.youtube.com/watch?v=vlKrBvXtP3o&t=850s"
+    },
+    {
+     "time": "16:10",
+     "seconds": 970,
+     "title": "CATS플러그인 임포트",
+     "url": "https://www.youtube.com/watch?v=vlKrBvXtP3o&t=970s"
+    },
+    {
+     "time": "22:21",
+     "seconds": 1341,
+     "title": "모델 임포트 및 CATS플러그인 사용",
+     "url": "https://www.youtube.com/watch?v=vlKrBvXtP3o&t=1341s"
+    }
+   ],
+   "recommended": false,
+   "interest": null,
+   "notes": "oEmbed répond 401 (intégration désactivée), mais la page de la vidéo est disponible. Vidéo de 2018 : Cats et SDK ont changé depuis.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "KVCG Official Channel",
+    "title": "VRChat 아바타 제작하기 1강 -블렌더와 CATS플러그인-"
+   }
+  },
+  {
+   "id": "KR9h4_ZdUto",
+   "url": "https://www.youtube.com/watch?v=KR9h4_ZdUto",
+   "title": "【VRChat用モデリング講座】Part1：はじめに【Blender2.9】",
+   "channel": "小咲南緒",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "小咲南緒",
+    "title": "【VRChat用モデリング講座】Part1：はじめに【Blender2.9】"
+   }
+  },
+  {
+   "id": "2PIiGbam7Sk",
+   "url": "https://www.youtube.com/watch?v=2PIiGbam7Sk",
+   "title": "【VRChat用モデリング講座】Part2：体の作り方【Blender2.9】",
+   "channel": "小咲南緒",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "小咲南緒",
+    "title": "【VRChat用モデリング講座】Part2：体の作り方【Blender2.9】"
+   }
+  },
+  {
+   "id": "MF7ZUFH-OHc",
+   "url": "https://www.youtube.com/watch?v=MF7ZUFH-OHc",
+   "title": "【VRChat用モデリング講座】Part4：頭の作り方【Blender2.9】",
+   "channel": "小咲南緒",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "小咲南緒",
+    "title": "【VRChat用モデリング講座】Part4：頭の作り方【Blender2.9】"
+   }
+  },
+  {
+   "id": "OBuC0UteeMs",
+   "url": "https://www.youtube.com/watch?v=OBuC0UteeMs",
+   "title": "【VRChat用モデリング講座】Part8：瞳と口内の作り方【Blender2.9】",
+   "channel": "小咲南緒",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "小咲南緒",
+    "title": "【VRChat用モデリング講座】Part8：瞳と口内の作り方【Blender2.9】"
+   }
+  },
+  {
+   "id": "Xg4AXYuzEqA",
+   "url": "https://www.youtube.com/watch?v=Xg4AXYuzEqA",
+   "title": "【第０回】ワニでもできる！モデリングforVRChat",
+   "channel": "禅zen",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "禅zen",
+    "title": "【第０回】ワニでもできる！モデリングforVRChat"
+   }
+  },
+  {
+   "id": "GlcKLaWO-0g",
+   "url": "https://www.youtube.com/watch?v=GlcKLaWO-0g",
+   "title": "【第１回】ワニでもできる！モデリングforVRChat - Blender2.8さわってみよう",
+   "channel": "禅zen",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.8"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "禅zen",
+    "title": "【第１回】ワニでもできる！モデリングforVRChat - Blender2.8さわってみよう"
+   }
+  },
+  {
+   "id": "Stms6M99Flo",
+   "url": "https://www.youtube.com/watch?v=Stms6M99Flo",
+   "title": "【第２回】ワニでもできる！モデリングforVRChat - モデリング",
+   "channel": "禅zen",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "禅zen",
+    "title": "【第２回】ワニでもできる！モデリングforVRChat - モデリング"
+   }
+  },
+  {
+   "id": "z0tubMR9m9s",
+   "url": "https://www.youtube.com/watch?v=z0tubMR9m9s",
+   "title": "🇩🇪 VrChat Tutorial : Avatar selber erstellen Teil 1 anfänger Tutorial",
+   "channel": "AnimeCustom",
+   "language": "de",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "AnimeCustom",
+    "title": "🇩🇪 VrChat Tutorial : Avatar selber erstellen Teil 1 anfänger Tutorial"
+   }
+  },
+  {
+   "id": "F3FBEZmijYo",
+   "url": "https://www.youtube.com/watch?v=F3FBEZmijYo",
+   "title": "VRChat Avatar Tutorial (Deutsch/German)",
+   "channel": "LENI",
+   "language": "de",
+   "language_basis": "titre",
+   "steps": [
+    "B",
+    "C",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "LENI",
+    "title": "VRChat Avatar Tutorial  (Deutsch/German)"
+   }
+  },
+  {
+   "id": "1Isi-z-z5lQ",
+   "url": "https://www.youtube.com/watch?v=1Isi-z-z5lQ",
+   "title": "Tutorial Avatare Erstellen für Vrchat - Folge 5- Avatare in Blender für Unity anpassen mit Cats",
+   "channel": "KasatkaVR",
+   "language": "de",
+   "language_basis": "titre",
+   "steps": [
+    "F"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender",
+    "Cats",
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Modélisation et textures",
+    "channel": "KasatkaVR",
+    "title": "Tutorial Avatare Erstellen für Vrchat - Folge 5- Avatare in Blender für Unity anpassen mit Cats"
+   }
+  },
+  {
+   "id": "-Fptl4oYeN4",
+   "url": "https://www.youtube.com/watch?v=-Fptl4oYeN4",
+   "title": "How to KitBash your own VRChat Avatar",
+   "channel": "Kika.",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Kika.",
+    "title": "How to KitBash your own VRChat Avatar"
+   }
+  },
+  {
+   "id": "NOed8jKqUSE",
+   "url": "https://www.youtube.com/watch?v=NOed8jKqUSE",
+   "title": "Create a VRChat Avatar in Minutes",
+   "channel": "Akaifuwa",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Akaifuwa",
+    "title": "Create a VRChat Avatar in Minutes"
+   }
+  },
+  {
+   "id": "8sY5xJmOn00",
+   "url": "https://www.youtube.com/watch?v=8sY5xJmOn00",
+   "title": "How to Create a Custom BOOTH Model in 2026! - VRChat Avatar Tutorial!",
+   "channel": "Lucinda Beskins",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Lucinda Beskins",
+    "title": "How to Create a Custom BOOTH Model in 2026! - VRChat Avatar Tutorial!"
+   }
+  },
+  {
+   "id": "DX7mLFlm00s",
+   "url": "https://www.youtube.com/watch?v=DX7mLFlm00s",
+   "title": "[VRC] How to put new clothes on your Avatar! (For Beginners) (Booth only)",
+   "channel": "Cid from VRChat | しどCh.",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "Le nom de chaîne contient « | », ce qui avait décalé le titre fourni.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Cid from VRChat",
+    "title": "しどCh. | [VRC] How to put new clothes on your Avatar! (For Beginners) (Booth only)"
+   }
+  },
+  {
+   "id": "pMk1sn7oo8Y",
+   "url": "https://www.youtube.com/watch?v=pMk1sn7oo8Y",
+   "title": "Vrchat How to Upload BOOTH Models + Outfits/Hair/Makeup",
+   "channel": "Evra",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Evra",
+    "title": "Vrchat How to Upload BOOTH Models + Outfits/Hair/Makeup"
+   }
+  },
+  {
+   "id": "QXwdKEPTSZI",
+   "url": "https://www.youtube.com/watch?v=QXwdKEPTSZI",
+   "title": "VRChat向けアバターの髪型の変更方法を解説します【羅生門と乳化について 】",
+   "channel": "ウラブイアールチャット【VRChat】",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "URA VRChat【JAPAN】",
+    "title": "How to change the hairstyle of your VRChat avatar [About Rashomon and emulsification]"
+   }
+  },
+  {
+   "id": "Q7jl32qB_VQ",
+   "url": "https://www.youtube.com/watch?v=Q7jl32qB_VQ",
+   "title": "How to change the hairstyle on your VRChat avatar - Custom VRChat avatar tutorial (Quest compatible)",
+   "channel": "FuuujinVRC",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "C",
+    "G",
+    "H"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "FuuujinVRC",
+    "title": "How to change the hairstyle on your VRChat avatar - Custom VRChat avatar tutorial (Quest compatible)"
+   }
+  },
+  {
+   "id": "4_R3f2PXdvs",
+   "url": "https://www.youtube.com/watch?v=4_R3f2PXdvs",
+   "title": "How to add clothes to your avatar using VRCFury (Quick)",
+   "channel": "Mae Renova",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRCFury"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Mae Renova",
+    "title": "How to add clothes to your avatar using VRCFury (Quick)"
+   }
+  },
+  {
+   "id": "0wxpUsqxpAY",
+   "url": "https://www.youtube.com/watch?v=0wxpUsqxpAY",
+   "title": "VRChat Unity - Adding Clothing To Your Avatar (Unity Method)",
+   "channel": "PxINKY",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "PxINKY",
+    "title": "VRChat Unity - Adding Clothing To Your Avatar (Unity Method)"
+   }
+  },
+  {
+   "id": "Dfy3MRM5yVs",
+   "url": "https://www.youtube.com/watch?v=Dfy3MRM5yVs",
+   "title": "【VRChat】初心者でも簡単！アバター改変①！色替え・服と髪の変更・アクセサリー追加で自分だけのアバターを作りましょう！",
+   "channel": "きいるGaming 【Xbox / VR / PCゲーム 紹介】",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "D",
+    "E",
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "きいるGaming 【Xbox / VR / PCゲーム 紹介】",
+    "title": "【VRChat】初心者でも簡単！アバター改変①！色替え・服と髪の変更・アクセサリー追加で自分だけのアバターを作りましょう！"
+   }
+  },
+  {
+   "id": "AuyzGdIaz7o",
+   "url": "https://www.youtube.com/watch?v=AuyzGdIaz7o",
+   "title": "How to Make Your Own Custom VRChat Avatar (Easy Step-by-Step Tutorial)",
+   "channel": "HTC VIVE",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "HTC VIVE",
+    "title": "How to Make Your Own Custom VRChat Avatar (Easy Step-by-Step Tutorial)"
+   }
+  },
+  {
+   "id": "ycwoCi8Ml-E",
+   "url": "https://www.youtube.com/watch?v=ycwoCi8Ml-E",
+   "title": "How to Make Your Own Custom VRChat Avatar in 2025 (Easy Tutorial)",
+   "channel": "HTC VIVE",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "HTC VIVE",
+    "title": "How to Make Your Own Custom VRChat Avatar in 2025 (Easy Tutorial)"
+   }
+  },
+  {
+   "id": "qtC-sCJ6nDk",
+   "url": "https://www.youtube.com/watch?v=qtC-sCJ6nDk",
+   "title": "Wie man einen VRCHAT Avatar erstellt!",
+   "channel": "Miizumelon",
+   "language": null,
+   "language_basis": null,
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "oEmbed a renvoyé un titre traduit en allemand ; langue parlée à vérifier.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Assemblage et tenues",
+    "channel": "Miizumelon",
+    "title": "How to create a VRCHAT avatar!"
+   }
+  },
+  {
+   "id": "ixT8MssX_AQ",
+   "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ",
+   "title": "How to Make a VRChat Avatar in 2025 Part 2 | Unity",
+   "channel": "Samaye",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1577,
+   "published": "2025-01-14",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "What you need",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=0s"
+    },
+    {
+     "time": "0:34",
+     "seconds": 34,
+     "title": "Making a Unity Project",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=34s"
+    },
+    {
+     "time": "1:30",
+     "seconds": 90,
+     "title": "Import FBX",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=90s"
+    },
+    {
+     "time": "2:35",
+     "seconds": 155,
+     "title": "Material Creation",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=155s"
+    },
+    {
+     "time": "5:00",
+     "seconds": 300,
+     "title": "Add textures to materials",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=300s"
+    },
+    {
+     "time": "9:20",
+     "seconds": 560,
+     "title": "Hair Material",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=560s"
+    },
+    {
+     "time": "11:09",
+     "seconds": 669,
+     "title": "Generic Cloth Normal",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=669s"
+    },
+    {
+     "time": "13:05",
+     "seconds": 785,
+     "title": "Enabling the Shapekeys we made",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=785s"
+    },
+    {
+     "time": "13:57",
+     "seconds": 837,
+     "title": "Set up Avatar Descriptor",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=837s"
+    },
+    {
+     "time": "15:30",
+     "seconds": 930,
+     "title": "Phys Bones",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=930s"
+    },
+    {
+     "time": "17:46",
+     "seconds": 1066,
+     "title": "Create an FX Layer",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=1066s"
+    },
+    {
+     "time": "20:20",
+     "seconds": 1220,
+     "title": "Setting up Expressions",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=1220s"
+    },
+    {
+     "time": "23:38",
+     "seconds": 1418,
+     "title": "Adding simple meshes in Unity",
+     "url": "https://www.youtube.com/watch?v=ixT8MssX_AQ&t=1418s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur projet Unity, matériaux, Avatar Descriptor, PhysBones et couche FX.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Samaye",
+    "title": "How to Make a VRChat Avatar in 2025 Part 2 | Unity"
+   }
+  },
+  {
+   "id": "t35ac1DiV04",
+   "url": "https://www.youtube.com/watch?v=t35ac1DiV04",
+   "title": "VRChat PhysBone Toggle Tutorial | Turn Avatar Physics On & Off",
+   "channel": "DedZedOffishal",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "DedZedOffishal",
+    "title": "VRChat PhysBone Toggle Tutorial | Turn Avatar Physics On & Off"
+   }
+  },
+  {
+   "id": "DlhUj_S2pIU",
+   "url": "https://www.youtube.com/watch?v=DlhUj_S2pIU",
+   "title": "VRChat Avatar Toggles",
+   "channel": "Dark",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Dark",
+    "title": "VRChat Avatar Toggles"
+   }
+  },
+  {
+   "id": "PTTnWUkswkU",
+   "url": "https://www.youtube.com/watch?v=PTTnWUkswkU",
+   "title": "VRChat Avatar Dynamics Tutorial - PhysBones",
+   "channel": "Sipp's Avatar Box",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 488,
+   "published": "2022-04-21",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=0s"
+    },
+    {
+     "time": "0:30",
+     "seconds": 30,
+     "title": "Adding the PhysBone Component",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=30s"
+    },
+    {
+     "time": "1:03",
+     "seconds": 63,
+     "title": "Transform Settings",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=63s"
+    },
+    {
+     "time": "1:50",
+     "seconds": 110,
+     "title": "Forces",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=110s"
+    },
+    {
+     "time": "4:15",
+     "seconds": 255,
+     "title": "Limits",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=255s"
+    },
+    {
+     "time": "5:40",
+     "seconds": 340,
+     "title": "Collision",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=340s"
+    },
+    {
+     "time": "6:09",
+     "seconds": 369,
+     "title": "Grab & Pose",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=369s"
+    },
+    {
+     "time": "6:47",
+     "seconds": 407,
+     "title": "Options (Animator Parameters)",
+     "url": "https://www.youtube.com/watch?v=PTTnWUkswkU&t=407s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur forces, limites, collision et paramètres PhysBones. Publiée en 2022 : l’interface a pu évoluer.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Sipp's Avatar Box",
+    "title": "VRChat Avatar Dynamics Tutorial - PhysBones"
+   }
+  },
+  {
+   "id": "UU9NFJz2qls",
+   "url": "https://www.youtube.com/watch?v=UU9NFJz2qls",
+   "title": "VRChat Avatar 3.0 Tutorial - Adding Facial Expressions to your Avatar",
+   "channel": "Sipp's Avatar Box",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 470,
+   "published": "2021-08-13",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=0s"
+    },
+    {
+     "time": "0:27",
+     "seconds": 27,
+     "title": "Creating Face Animations",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=27s"
+    },
+    {
+     "time": "1:21",
+     "seconds": 81,
+     "title": "Method 1: Hand Gestures",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=81s"
+    },
+    {
+     "time": "2:38",
+     "seconds": 158,
+     "title": "Creating FX Controller, Expression Menu & Expression Parameters",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=158s"
+    },
+    {
+     "time": "3:21",
+     "seconds": 201,
+     "title": "Method 2: Toggles",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=201s"
+    },
+    {
+     "time": "5:06",
+     "seconds": 306,
+     "title": "Method 3: Puppet Menu",
+     "url": "https://www.youtube.com/watch?v=UU9NFJz2qls&t=306s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur expressions par gestes, toggles et puppet menu.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Sipp's Avatar Box",
+    "title": "VRChat Avatar 3.0 Tutorial - Adding Facial Expressions to your Avatar"
+   }
+  },
+  {
+   "id": "XqtSg6_W07Y",
+   "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y",
+   "title": "VRChat Avatar 3.0 Tutorial - Toggling Props & Accessories",
+   "channel": "Sipp's Avatar Box",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 329,
+   "published": "2021-11-28",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Intro",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=0s"
+    },
+    {
+     "time": "0:15",
+     "seconds": 15,
+     "title": "Creating FX Controller, Expression Menu & Expression Parameters",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=15s"
+    },
+    {
+     "time": "0:57",
+     "seconds": 57,
+     "title": "Toggling a Prop (Bools)",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=57s"
+    },
+    {
+     "time": "1:18",
+     "seconds": 78,
+     "title": "Making Animations",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=78s"
+    },
+    {
+     "time": "3:30",
+     "seconds": 210,
+     "title": "Toggling Accessories (Ints)",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=210s"
+    },
+    {
+     "time": "5:13",
+     "seconds": 313,
+     "title": "Closing",
+     "url": "https://www.youtube.com/watch?v=XqtSg6_W07Y&t=313s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur contrôleur FX, menu, paramètres et animations de toggle.",
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Sipp's Avatar Box",
+    "title": "VRChat Avatar 3.0 Tutorial - Toggling Props & Accessories"
+   }
+  },
+  {
+   "id": "pdvHwadhHwg",
+   "url": "https://www.youtube.com/watch?v=pdvHwadhHwg",
+   "title": "How to add Expressions and Animations to your Custom VRChat 2.0 Avatar 2020",
+   "channel": "Sitra Salmiakki 💤😈 Horror Enthusiast",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": "SDK Avatars 2.0, obsolète.",
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Sitra Salmiakki 💤😈 Horror Enthusiast",
+    "title": "How to add Expressions and Animations to your Custom VRChat 2.0 Avatar 2020"
+   }
+  },
+  {
+   "id": "Q8Gxir67ISU",
+   "url": "https://www.youtube.com/watch?v=Q8Gxir67ISU",
+   "title": "[VRChat Tutorial Series] Part 1: Avatar Basics",
+   "channel": "Sionnach",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": "débutant",
+   "level_basis": "titre",
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Sionnach",
+    "title": "[VRChat Tutorial Series] Part 1: Avatar Basics"
+   }
+  },
+  {
+   "id": "vWr4diTDqJM",
+   "url": "https://www.youtube.com/watch?v=vWr4diTDqJM",
+   "title": "How to upload a VRChat Avatar - Complete Guide! [PC, Quest & VRoid]",
+   "channel": "The Virtual Reality Show",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G",
+    "H"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "VRoid Studio"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "The Virtual Reality Show",
+    "title": "How to upload a VRChat Avatar - Complete Guide! [PC, Quest & VRoid]"
+   }
+  },
+  {
+   "id": "ukyjRAsMJJM",
+   "url": "https://www.youtube.com/watch?v=ukyjRAsMJJM",
+   "title": "How to make and upload a VRChat Avatar QUICK & EASY!!!",
+   "channel": "The Virtual Reality Show",
+   "language": "en",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "The Virtual Reality Show",
+    "title": "How to make and upload a VRChat Avatar QUICK & EASY!!!"
+   }
+  },
+  {
+   "id": "tWtj1lOkTl4",
+   "url": "https://www.youtube.com/watch?v=tWtj1lOkTl4",
+   "title": "Como subir fácil Avatars 3.0 a VRCHAT en ESPAÑOL!-(Agosto 2020)",
+   "channel": "Mr. Ivanovichh",
+   "language": "es",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "Mr. Ivanovichh",
+    "title": "Como subir fácil Avatars 3.0 a VRCHAT en ESPAÑOL!-(Agosto 2020)"
+   }
+  },
+  {
+   "id": "f4IbFRFTGUc",
+   "url": "https://www.youtube.com/watch?v=f4IbFRFTGUc",
+   "title": "【VRChat】『ネコでもわかるAvatars3.0』入門編：アバターをアップロードしてみよう！（色改変付き！）Unity2019対応版",
+   "channel": "めかにゃんこ",
+   "language": "ja",
+   "language_basis": "titre",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity"
+   ],
+   "software_version": {
+    "Unity": "2019"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": null,
+   "published": null,
+   "verification": {
+    "link": "disponible",
+    "metadata": "oembed",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "annexe",
+   "provided": {
+    "category": "Unity et animations",
+    "channel": "めかにゃんこ",
+    "title": "【VRChat】『ネコでもわかるAvatars3.0』入門編：アバターをアップロードしてみよう！（色改変付き！）Unity2019対応版"
+   }
+  },
+  {
+   "id": "rSM4MprR3xc",
+   "url": "https://www.youtube.com/watch?v=rSM4MprR3xc",
+   "title": "Blender Character Tutorial - Part 7 (Torso & Legs)",
+   "channel": "Woolly Bugger Pictures",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 611,
+   "published": "2024-01-23",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  },
+  {
+   "id": "jwvqAM8_wug",
+   "url": "https://www.youtube.com/watch?v=jwvqAM8_wug",
+   "title": "Blender Character Series - Modeling Legs",
+   "channel": "David Bittorf",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": null,
+   "format_basis": null,
+   "duration_seconds": 518,
+   "published": "2024-07-01",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  },
+  {
+   "id": "tNkdOe-BAJo",
+   "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo",
+   "title": "Blender 2.9 Tutorial - Stylized Character Modeling - Part 3 of 9: Retopologizing the Body",
+   "channel": "Russell Midfield",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 1558,
+   "published": "2020-10-07",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=0s"
+    },
+    {
+     "time": "1:11",
+     "seconds": 71,
+     "title": "Retopology Setup/Eyebrows",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=71s"
+    },
+    {
+     "time": "3:23",
+     "seconds": 203,
+     "title": "Retopologizing the Hips & Legs",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=203s"
+    },
+    {
+     "time": "5:39",
+     "seconds": 339,
+     "title": "Built-in Blender Add-on \"F2\"",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=339s"
+    },
+    {
+     "time": "7:36",
+     "seconds": 456,
+     "title": "Connecting the Hips & Legs",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=456s"
+    },
+    {
+     "time": "10:25",
+     "seconds": 625,
+     "title": "Retopologizing the Upper Body",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=625s"
+    },
+    {
+     "time": "11:17",
+     "seconds": 677,
+     "title": "Retopologizing the Shoulder",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=677s"
+    },
+    {
+     "time": "20:20",
+     "seconds": 1220,
+     "title": "Elbow & Knee Patches",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=1220s"
+    },
+    {
+     "time": "23:11",
+     "seconds": 1391,
+     "title": "Shrinkwrap the Low Poly Mesh to the High Poly Sculpt",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=1391s"
+    },
+    {
+     "time": "24:33",
+     "seconds": 1473,
+     "title": "Fixing Artifacts in the Shrinkwrap",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=1473s"
+    },
+    {
+     "time": "25:34",
+     "seconds": 1534,
+     "title": "Wrap-up",
+     "url": "https://www.youtube.com/watch?v=tNkdOe-BAJo&t=1534s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur retopologie des hanches, jambes, épaule, coude et genou. Humain stylisé, pas VRChat.",
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  },
+  {
+   "id": "XDfs63C5qYA",
+   "url": "https://www.youtube.com/watch?v=XDfs63C5qYA",
+   "title": "Body Retopology - Blender Character Sculpt Tutorial part 5",
+   "channel": "Bran Sculpts",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "C"
+   ],
+   "steps_basis": "titre",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 3908,
+   "published": "2023-01-25",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [],
+   "recommended": false,
+   "interest": null,
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  },
+  {
+   "id": "yVQyTophhac",
+   "url": "https://www.youtube.com/watch?v=yVQyTophhac",
+   "title": "Blender 2.9 Tutorial - How to UV Unwrap & Texture Paint Hands",
+   "channel": "Russell Midfield",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "E"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Blender"
+   ],
+   "software_version": {
+    "Blender": "2.9"
+   },
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 883,
+   "published": "2020-09-28",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "0:00",
+     "seconds": 0,
+     "title": "Introduction",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=0s"
+    },
+    {
+     "time": "0:19",
+     "seconds": 19,
+     "title": "UV Unwrap",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=19s"
+    },
+    {
+     "time": "3:11",
+     "seconds": 191,
+     "title": "Refining the Sculpt with Multi-resolution modifier",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=191s"
+    },
+    {
+     "time": "4:28",
+     "seconds": 268,
+     "title": "Painting the Base Color",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=268s"
+    },
+    {
+     "time": "9:12",
+     "seconds": 552,
+     "title": "Texturing with Bump Map",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=552s"
+    },
+    {
+     "time": "11:01",
+     "seconds": 661,
+     "title": "Adding Roughness",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=661s"
+    },
+    {
+     "time": "12:29",
+     "seconds": 749,
+     "title": "Ambient Occlusion Node",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=749s"
+    },
+    {
+     "time": "14:11",
+     "seconds": 851,
+     "title": "Wrap-up",
+     "url": "https://www.youtube.com/watch?v=yVQyTophhac&t=851s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Chapitres sur dépliage UV et peinture d’une main. Pas spécifique à VRChat.",
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  },
+  {
+   "id": "0u1g0TYoJsU",
+   "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU",
+   "title": "Create Avatars & World Projects - VRChat Creator Companion",
+   "channel": "VRChat Tutorials",
+   "language": "en",
+   "language_basis": "piste de sous-titres automatique",
+   "steps": [
+    "G"
+   ],
+   "steps_basis": "chapitres publiés",
+   "level": null,
+   "level_basis": null,
+   "software": [
+    "Unity",
+    "VCC"
+   ],
+   "software_version": {},
+   "format": "tutoriel guidé",
+   "format_basis": "titre",
+   "duration_seconds": 493,
+   "published": "2023-03-09",
+   "verification": {
+    "link": "disponible",
+    "metadata": "page",
+    "transcript": "non consultée",
+    "watched": false,
+    "checked_on": "2026-12-26"
+   },
+   "chapters": [
+    {
+     "time": "00:00",
+     "seconds": 0,
+     "title": "What's the Creator Companion?",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=0s"
+    },
+    {
+     "time": "00:40",
+     "seconds": 40,
+     "title": "Common Questions",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=40s"
+    },
+    {
+     "time": "02:10",
+     "seconds": 130,
+     "title": "Install the Creator Companion",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=130s"
+    },
+    {
+     "time": "03:23",
+     "seconds": 203,
+     "title": "Overview",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=203s"
+    },
+    {
+     "time": "03:53",
+     "seconds": 233,
+     "title": "Creating Projects",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=233s"
+    },
+    {
+     "time": "05:39",
+     "seconds": 339,
+     "title": "Updating Packages",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=339s"
+    },
+    {
+     "time": "06:09",
+     "seconds": 369,
+     "title": "Migrating Projects",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=369s"
+    },
+    {
+     "time": "07:35",
+     "seconds": 455,
+     "title": "Next Steps",
+     "url": "https://www.youtube.com/watch?v=0u1g0TYoJsU&t=455s"
+    }
+   ],
+   "recommended": true,
+   "interest": "Vidéo intégrée par VRChat dans sa documentation « Creating Your First Avatar ». Publiée en 2023.",
+   "notes": null,
+   "origin": "complément",
+   "provided": null
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+name: Problème / Bug
+description: Un script, le skill ou un guide ne fonctionne pas. English is welcome.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Ne joignez ni avatar privé, ni identifiant, ni chemin contenant votre nom. / Do not attach private avatars, credentials or paths containing your name.
+  - type: textarea
+    id: what
+    attributes:
+      label: Ce qui se passe, et ce qui était attendu / What happens, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Demande faite à Claude ou commande exacte / Prompt or exact command
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Message d'erreur ou rapport / Error message or report
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "Windows 11, Blender 4.5, Unity 2022.3.22f1, SDK 3.x, skill 0.1.0"
+    validations:
+      required: true

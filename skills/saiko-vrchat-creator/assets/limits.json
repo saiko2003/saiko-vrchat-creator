@@ -1,0 +1,40 @@
+{
+  "source": "https://creators.vrchat.com/avatars/avatar-performance-ranking-system/",
+  "source_size": "https://creators.vrchat.com/avatars/avatar-size-limits/",
+  "page_updated": "2026-10-21",
+  "checked_on": "2026-12-26",
+  "ranks": ["Excellent", "Good", "Medium", "Poor"],
+  "note": "Valeur maximale de chaque rang. Au-delà de Poor : Very Poor. Le SDK VRChat fait foi.",
+  "pc": {
+    "triangles": [32000, 70000, 70000, 70000],
+    "texture_memory_mb": [40, 75, 110, 150],
+    "skinned_meshes": [1, 2, 8, 16],
+    "basic_meshes": [4, 8, 16, 24],
+    "material_slots": [4, 8, 16, 32],
+    "bones": [75, 150, 256, 400],
+    "physbone_components": [4, 8, 16, 32],
+    "physbone_transforms": [16, 64, 128, 256],
+    "physbone_colliders": [4, 8, 16, 32],
+    "physbone_collision_checks": [32, 128, 256, 512],
+    "contacts": [8, 16, 24, 32],
+    "constraints": [100, 250, 300, 350],
+    "download_mb": 200,
+    "uncompressed_mb": 500
+  },
+  "android": {
+    "triangles": [7500, 10000, 15000, 20000],
+    "texture_memory_mb": [10, 18, 25, 40],
+    "skinned_meshes": [1, 1, 2, 2],
+    "basic_meshes": [1, 1, 2, 2],
+    "material_slots": [1, 1, 2, 4],
+    "bones": [75, 90, 150, 150],
+    "physbone_components": [0, 4, 6, 8],
+    "physbone_transforms": [0, 16, 32, 64],
+    "physbone_colliders": [0, 4, 8, 16],
+    "physbone_collision_checks": [0, 16, 32, 64],
+    "contacts": [2, 4, 8, 16],
+    "constraints": [30, 60, 120, 150],
+    "download_mb": 10,
+    "uncompressed_mb": 40
+  }
+}
